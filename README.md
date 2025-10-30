@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Zach @ranki106 - I'm a full time engineer in Hyogo, Japan
+- 👋 Hi, I’m Zach @ranki106 - Former software engineer in Hyogo, Japan. Currently looking for work
 - 👀 I’m interested in Japanese Language, programming, cooking and playing video games
-- 🌱 I’m currently learning front end development with React
+- 🌱 I’m currently learning front end development with React, Astro and Backend with Node.Js, Python and MongoDB
 - 📫 How to reach me: Check my profile for links to my linkedin / twitter
 
 <!---
