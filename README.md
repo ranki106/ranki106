@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Zach @ranki106 - Software engineer in Saitama, Japan. Currently looking for work
+- 👋 Hi, I’m Zach @ranki106 - Software engineer in Tokyo, Japan. Working for Callisto Inc.
 - 👀 I’m interested in Japanese Language, programming, cooking and playing video games
 - 🌱 I’m currently learning front end development with React, Astro and Backend with Node.Js, Python and MongoDB
 - 📫 How to reach me: Check my profile for links to my linkedin / twitter
